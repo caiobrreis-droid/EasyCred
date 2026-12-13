@@ -13,9 +13,9 @@ const display = Archivo({
 const body = Figtree({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
 const descricaoBusca =
-  "Aumento de rating para você e sua empresa, limpeza de nome, ação revisional, score e Bacen. Atendimento pelo WhatsApp em Boa Vista (RR) e todo o Brasil.";
+  "Aumento de rating para você e sua empresa, limpeza de nome, revisional de veículos, score e Bacen. Atendimento pelo WhatsApp em Boa Vista (RR) e todo o Brasil.";
 
-const tituloPadrao = "EasyCred | Limpeza de nome, aumento de rating e ação revisional";
+const tituloPadrao = "EasyCred | Limpeza de nome, aumento de rating e revisional de veículos";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "aumento de rating",
     "rating bancário",
     "rating pessoa jurídica",
-    "ação revisional",
+    "revisional de parcela de veículos",
     "revisão de financiamento de veículo",
     "revisional de veículo",
     "juros abusivos financiamento de carro",

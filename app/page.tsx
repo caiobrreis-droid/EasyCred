@@ -13,7 +13,7 @@ import { Tilt } from "@/components/Tilt";
 import { Timeline } from "@/components/Timeline";
 import { linkWhatsApp, site } from "@/lib/site";
 
-const FAIXA = ["Aumento de rating", "Limpeza de CPF", "Limpeza de CNPJ", "Ação revisional", "Aumento de score", "Bacen", "Consulta completa"];
+const FAIXA = ["Aumento de rating", "Limpeza de CPF", "Limpeza de CNPJ", "Revisional de veículos", "Aumento de score", "Bacen", "Consulta completa"];
 
 const PASSOS = [
   { titulo: "Você chama", texto: "Mande uma mensagem no WhatsApp contando a sua situação." },
@@ -36,8 +36,8 @@ const DUVIDAS = [
     r: "É a classificação de risco que os bancos atribuem a cada CPF e CNPJ, numa escala de AA a H. Trabalhamos o rating tanto de pessoa física quanto de empresas.",
   },
   {
-    p: "O que é ação revisional?",
-    r: "É um processo para revisar o contrato de financiamento do seu veículo (carro, moto ou caminhão) quando há juros ou cobranças abusivas. Primeiro analisamos o seu contrato para ver se cabe a ação.",
+    p: "O que é a revisional de parcela de veículos?",
+    r: "É uma ação para revisar as parcelas do financiamento do seu veículo quando há juros ou cobranças abusivas. Primeiro analisamos o seu contrato para ver se cabe a ação.",
   },
   {
     p: "Vocês atendem fora de Roraima?",
@@ -111,7 +111,7 @@ export default function Home() {
                 <span className="adesivo adesivo--azul">Resolva suas pendências.</span>
               </h1>
               <p className="hero__lead">
-                A EasyCred cuida do seu CPF e do CNPJ da sua empresa: aumento de rating, limpeza de nome, ação revisional,
+                A EasyCred cuida do seu CPF e do CNPJ da sua empresa: aumento de rating, limpeza de nome, revisional de parcela de veículos,
                 score e pendências no Bacen. Tudo pelo WhatsApp, sem sair de casa.
               </p>
               <div className="hero__acoes">
@@ -299,16 +299,16 @@ export default function Home() {
 
               <article className="card spot card--revisional" data-reveal data-tilt>
                 <div className="card__topo">
-                  <span className="card__tag">Financiamento de veículos</span>
-                  <h3>Ação revisional</h3>
+                  <span className="card__tag">Financiamento</span>
+                  <h3>Revisional de parcela de veículos</h3>
                   <p>
-                    Analisamos o contrato de financiamento do seu carro, moto ou caminhão. Se houver juros ou cobranças
+                    Analisamos o financiamento do seu veículo. Se houver juros ou cobranças
                     abusivas, entramos com a ação para revisar os valores, com apoio jurídico.
                   </p>
                 </div>
                 <a
                   className="card__link"
-                  href={linkWhatsApp("Olá! Quero saber sobre ação revisional do financiamento do meu veículo.")}
+                  href={linkWhatsApp("Olá! Quero saber sobre a revisional de parcela do meu veículo.")}
                   target="_blank"
                   rel="noopener noreferrer"
                 >

@@ -39,7 +39,7 @@ async function og() {
       <text x="64" y="456" font-size="56" fill="#0B6BCB" stroke="#ffffff" stroke-width="12" paint-order="stroke" stroke-linejoin="round">pendências.</text>
     </g>
     <g font-family="Arial, sans-serif">
-      <text x="66" y="520" font-size="24" font-weight="700" fill="#0E2350">Aumento de rating, limpeza de nome e ação revisional</text>
+      <text x="66" y="520" font-size="24" font-weight="700" fill="#0E2350">Rating, limpeza de nome e revisional de veículos</text>
       <rect x="64" y="545" width="330" height="50" rx="25" fill="#16A352"/>
       <text x="229" y="578" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">WhatsApp (95) 98101-4533</text>
     </g>
