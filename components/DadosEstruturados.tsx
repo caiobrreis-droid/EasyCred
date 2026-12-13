@@ -5,7 +5,7 @@ type Duvida = { p: string; r: string };
 const SERVICOS = [
   { nome: "Aumento de rating", descricao: "Melhoria da classificação de risco (rating) de pessoa física e jurídica nos bancos." },
   { nome: "Limpeza de nome", descricao: "Retirada de restrições de CPF e CNPJ nos órgãos de proteção, como Serasa, SPC e Boa Vista." },
-  { nome: "Ação revisional", descricao: "Revisão de contratos de financiamento, empréstimo ou cartão com juros ou cobranças abusivas." },
+  { nome: "Ação revisional", descricao: "Revisão de contratos de financiamento de veículos (carro, moto ou caminhão) com juros ou cobranças abusivas." },
   { nome: "Aumento de score", descricao: "Análise de cadastro e histórico para tratar o que pesa no score." },
   { nome: "Bacen", descricao: "Atuação em apontamentos no Banco Central (Registrato e SCR)." },
   { nome: "Consulta completa de CPF e CNPJ", descricao: "Levantamento do que aparece no nome do cliente." },

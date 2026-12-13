@@ -37,7 +37,7 @@ const DUVIDAS = [
   },
   {
     p: "O que é ação revisional?",
-    r: "É um processo para revisar contratos de financiamento, empréstimo ou cartão quando há juros ou cobranças abusivas. Primeiro analisamos o seu contrato para ver se cabe a ação.",
+    r: "É um processo para revisar o contrato de financiamento do seu veículo (carro, moto ou caminhão) quando há juros ou cobranças abusivas. Primeiro analisamos o seu contrato para ver se cabe a ação.",
   },
   {
     p: "Vocês atendem fora de Roraima?",
@@ -200,7 +200,7 @@ export default function Home() {
               <h2 id="servicos-titulo" className="secao__titulo">
                 Serviços para você e para a sua empresa.
               </h2>
-              <p>Do nome negativado ao contrato com juros abusivos. Cada caso é analisado antes de qualquer contratação.</p>
+              <p>Do nome negativado ao financiamento de veículo com juros abusivos. Cada caso é analisado antes de qualquer contratação.</p>
             </div>
 
             <div className="bento">
@@ -299,20 +299,20 @@ export default function Home() {
 
               <article className="card spot card--revisional" data-reveal data-tilt>
                 <div className="card__topo">
-                  <span className="card__tag">Contratos e juros</span>
+                  <span className="card__tag">Financiamento de veículos</span>
                   <h3>Ação revisional</h3>
                   <p>
-                    Analisamos seus contratos de financiamento, empréstimo ou cartão. Se houver juros ou cobranças abusivas,
-                    entramos com a ação para revisar os valores, com apoio jurídico.
+                    Analisamos o contrato de financiamento do seu carro, moto ou caminhão. Se houver juros ou cobranças
+                    abusivas, entramos com a ação para revisar os valores, com apoio jurídico.
                   </p>
                 </div>
                 <a
                   className="card__link"
-                  href={linkWhatsApp("Olá! Quero saber sobre ação revisional.")}
+                  href={linkWhatsApp("Olá! Quero saber sobre ação revisional do financiamento do meu veículo.")}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Analisar meu contrato <Seta />
+                  Analisar meu financiamento <Seta />
                 </a>
               </article>
 
