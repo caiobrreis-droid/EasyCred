@@ -2,7 +2,7 @@
 
 Site institucional da EasyCred (limpa nome, score, rating e Bacen).
 
-No ar em: https://easycred.pages.dev
+No ar em: https://easycredbrasil.com.br (também em https://easycred.pages.dev)
 
 ## Rodar localmente
 
@@ -26,7 +26,7 @@ Os cabeçalhos de segurança ficam em `public/_headers`.
 ## Variáveis
 
 - `NEXT_PUBLIC_WHATSAPP`: troca o número de atendimento (padrão `5595981014533`, definido em `lib/site.ts`). Como o site é estático, a variável só vale se existir **no momento do build**.
-- `NEXT_PUBLIC_SITE_URL`: endereço final do site (padrão `https://easycred.pages.dev`), usado nas prévias de link.
+- `NEXT_PUBLIC_SITE_URL`: endereço final do site (padrão `https://easycredbrasil.com.br`), usado no canonical, sitemap, JSON-LD e prévias de link.
 
 ## Consulta de CPF (desligada)
 
@@ -38,7 +38,7 @@ O componente `components/ConsultaScore.tsx` e os provedores em `lib/consulta/` c
 - `robots.txt`, `sitemap.xml` e `manifest.webmanifest` são gerados por `app/robots.ts`, `app/sitemap.ts` e `app/manifest.ts`.
 - Dados estruturados (JSON-LD) em `components/DadosEstruturados.tsx`: empresa (FinancialService com CNPJ, cidade, WhatsApp e Instagram), site, serviços e perguntas frequentes.
 - Imagem de compartilhamento (`public/og.jpg`) e ícones (`app/icon.png`, `app/apple-icon.png`, `public/icon-*.png`) são gerados a partir da logo e da foto com `npm run imagens`.
-- Quando o domínio próprio estiver ligado, defina `NEXT_PUBLIC_SITE_URL` (ex.: `https://www.easycredrr.com.br`) antes do `npm run deploy` para que canonical, sitemap e JSON-LD usem o endereço novo, e cadastre o site no Google Search Console.
+- O domínio easycredbrasil.com.br (registro.br) usa os DNS da Cloudflare (chin e elijah.ns.cloudflare.com) e está ligado ao projeto Pages `easycred`. Cadastre o site no Google Search Console e envie o sitemap.
 
 ## Efeitos 3D
 

@@ -1,7 +1,7 @@
 export const site = {
   nome: "EasyCred",
-  /** Endereço público do site (troque por NEXT_PUBLIC_SITE_URL quando o domínio próprio estiver ligado). */
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://easycred.pages.dev").replace(/\/$/, ""),
+  /** Endereço público do site (domínio próprio). NEXT_PUBLIC_SITE_URL troca, se preciso. */
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://easycredbrasil.com.br").replace(/\/$/, ""),
   descricao:
     "A EasyCred cuida do seu CPF e do CNPJ da sua empresa: aumento de rating, limpeza de nome, revisional de parcela de veículos, score e pendências no Bacen. Atendimento pelo WhatsApp em Boa Vista (RR) e em todo o Brasil.",
   razaoSocial: "V. H Empreendimentos Ltda",
