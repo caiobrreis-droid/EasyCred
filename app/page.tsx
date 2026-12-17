@@ -33,7 +33,7 @@ const DUVIDAS = [
   },
   {
     p: "O que é rating?",
-    r: "É a classificação de risco que os bancos atribuem a cada CPF e CNPJ, numa escala de AA a H. Trabalhamos o rating tanto de pessoa física quanto de empresas.",
+    r: "É a classificação de risco que os bancos atribuem a cada CPF e CNPJ, numa escala de AAA a H. Trabalhamos o rating tanto de pessoa física quanto de empresas.",
   },
   {
     p: "O que é a revisional de parcela de veículos?",
@@ -212,13 +212,13 @@ export default function Home() {
                   </div>
                   <h3>Aumento de rating</h3>
                   <p>
-                    Rating é a nota de risco que os bancos dão ao seu CPF ou CNPJ, numa escala que vai de AA a H. A gente
+                    Rating é a nota de risco que os bancos dão ao seu CPF ou CNPJ, numa escala que vai de AAA a H. A gente
                     analisa o que está pesando na sua classificação e trabalha para melhorá-la, para você e para a sua
                     empresa.
                   </p>
                 </div>
                 <div className="escala" aria-hidden="true">
-                  {["AA", "A", "B", "C", "D", "E", "F", "G", "H"].map((n, i) => (
+                  {["AAA", "AA", "A", "B", "C", "D", "E", "F", "G", "H"].map((n, i) => (
                     <span key={n} className={`escala__nivel escala__nivel--${i}`}>
                       {n}
                     </span>
